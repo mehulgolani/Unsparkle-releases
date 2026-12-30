@@ -1,0 +1,8 @@
+{
+  "versionCode": 4,
+  "version": "1.0.3",
+  "apk": "https://raw.githubusercontent.com/mehulgolani/Unsparkle-releases/cbed8f9422518af6b8b96d789d63a9b20a1159c0/Unsparkle.apk",
+  "size": 35937635,
+  "sha256": "9257996d61c444468448cb08125e80d5f2102711bcc689c77994ed0f4f0f6a9c",
+  "notes": "More stable: finished work is kept when your phone closes the app, and videos keep their full size."
+}
