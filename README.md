@@ -2,11 +2,11 @@
 
 Removes the visible Gemini sparkle from photos and videos you made. Free, no account, and your files never leave your phone.
 
-**[Download the newest version](https://github.com/mehulgolani/Unsparkle-releases/releases/latest)** (Android 7 or newer)
+**[Download the newest version](https://github.com/mehulgolani/Unsparkle-releases/raw/main/Unsparkle.apk)** (Android 7 or newer)
 
 ## Install
 
-1. Open the link above on your phone and tap the file that ends in `.apk`.
+1. Tap the link above on your phone, then open the downloaded file `Unsparkle.apk`.
 2. Android asks whether your browser may install apps. Allow it, then tap **Install**.
 3. If Play Protect says it doesn't know the app, that is normal for apps from outside the Play Store.
 
